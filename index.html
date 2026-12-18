@@ -1,0 +1,577 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    box-sizing: border-box;
+}
+<title>Crystal Exclusive Boutique</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+
+body {
+    font-family: Georgia, serif;
+    background: #fffaf6;
+    color: #49352f;
+}
+
+/* HEADER */
+header {
+    background: #f3e6df;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #815b50;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    text-align: center;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #49352f;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #bc8c78;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background: #b88772;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #805747;
+}
+
+/* HOMEPAGE */
+.hero {
+    min-height: 480px;
+    background:
+    linear-gradient(rgba(40,20,20,.4),
+    rgba(40,20,20,.4)),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b')
+    center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* COLLECTION */
+.collection {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #987c70;
+    margin-bottom: 35px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(210px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    padding-bottom: 20px;
+    border: 1px solid #f0e3dc;
+    border-radius: 7px;
+    overflow: hidden;
+    transition: transform .3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.product h3 {
+    margin: 16px 0 8px;
+}
+
+.product p {
+    color: #b88772;
+    margin-bottom: 8px;
+}
+
+/* TABLES */
+.tables {
+    padding: 60px 8%;
+    text-align: center;
+    background: #fffaf6;
+}
+
+.tables h2 {
+    color: #815b50;
+    margin: 40px 0 15px;
+}
+
+.tables p {
+    color: #987c70;
+    margin-bottom: 20px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 40px;
+}
+
+.tables table {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+.tables th,
+.tables td {
+    border: 1px solid #e5cfc4;
+    padding: 14px;
+}
+
+.tables th {
+    background: #b88772;
+    color: white;
+}
+
+.tables tr:nth-child(even) {
+    background: #f3e6df;
+}
+
+.tables tr:hover {
+    background: #f8eee8;
+}
+
+/* ABOUT */
+.about {
+    background: #f3e6df;
+    padding: 65px 10%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.9;
+}
+
+/* LOCATION */
+.location {
+    padding: 60px 10%;
+    text-align: center;
+    background: #fffaf6;
+}
+
+.location p {
+    margin: 18px;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+.contact {
+    padding: 60px 10%;
+    text-align: center;
+    background: #f3e6df;
+}
+
+.contact p {
+    margin: 15px;
+    line-height: 1.6;
+}
+
+.contact a {
+    color: #a57461;
+}
+
+/* FOOTER */
+footer {
+    background: #49352f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* MOBILE DESIGN */
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <div class="logo">
+        CRYSTAL
+        <span>EXCLUSIVE BOUTIQUE</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#collection">Collection</a>
+        <a href="#tables">Size & Prices</a>
+        <a href="#about">About</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+<!-- HOMEPAGE -->
+<section class="hero" id="home">
+
+    <div>
+        <h1>Elegance is an Attitude.</h1>
+
+        <p>
+        Discover your beauty.<br>
+        Define your style.<br>
+        Wear your confidence.
+        </p>
+
+        <a href="#collection" class="btn">
+            Explore Collection
+        </a>
+    </div>
+
+</section>
+
+<!-- CLOTHING COLLECTION -->
+<section class="collection" id="collection">
+
+    <h2 class="section-title">
+        Our Exclusive Collection
+    </h2>
+
+    <p class="subtitle">
+        Fashion made to make you feel special.
+    </p>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="T-shirts">
+            <h3>Classic T-Shirts</h3>
+            <p>Everyday Essentials</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c" alt="Fashion tops">
+            <h3>Stylish Tops</h3>
+            <p>Beautiful Everyday Tops</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d" alt="Jeans">
+            <h3>Fashion Jeans</h3>
+            <p>Classic Denim Collection</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1" alt="Trousers">
+            <h3>Elegant Trousers</h3>
+            <p>Smart and Classy</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b" alt="Dresses">
+            <h3>Beautiful Dresses</h3>
+            <p>Dress to Impress</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27" alt="Casual shirts">
+            <h3>Casual Shirts</h3>
+            <p>Relaxed and Stylish</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153" alt="Skirts">
+            <h3>Fashion Skirts</h3>
+            <p>Feminine and Elegant</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7" alt="Hoodies">
+            <h3>Comfortable Hoodies</h3>
+            <p>Relaxed Streetwear</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1544441893-675973e31985" alt="Jackets">
+            <h3>Stylish Jackets</h3>
+            <p>Complete Your Outfit</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d" alt="Fashion outfits">
+            <h3>Matching Sets</h3>
+            <p>Perfectly Coordinated Looks</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b" alt="Luxury outfits">
+            <h3>Luxury Outfits</h3>
+            <p>Exclusive Fashion Pieces</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1506629905607-d9c297d3e3d5" alt="Shorts">
+            <h3>Fashion Shorts</h3>
+            <p>Casual and Comfortable</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- THREE BOUTIQUE TABLES -->
+<section class="tables" id="tables">
+
+    <h2>Our Clothing Size Guide</h2>
+    <p>Find the size that suits you.</p>
+
+    <div class="table-container">
+    <table>
+        <tr>
+            <th>Size</th>
+            <th>Description</th>
+        </tr>
+        <tr><td>XS</td><td>Extra Small</td></tr>
+        <tr><td>S</td><td>Small</td></tr>
+        <tr><td>M</td><td>Medium</td></tr>
+        <tr><td>L</td><td>Large</td></tr>
+        <tr><td>XL</td><td>Extra Large</td></tr>
+        <tr><td>XXL</td><td>Double Extra Large</td></tr>
+    </table>
+    </div>
+
+    <h2>Our Clothing Price List</h2>
+    <p>Explore our clothing categories and prices.</p>
+
+    <div class="table-container">
+    <table>
+        <tr>
+            <th>Clothing</th>
+            <th>Price (GHS)</th>
+        </tr>
+        <tr><td>T-Shirts</td><td>To be updated</td></tr>
+        <tr><td>Dresses</td><td>To be updated</td></tr>
+        <tr><td>Jeans</td><td>To be updated</td></tr>
+        <tr><td>Tops</td><td>To be updated</td></tr>
+        <tr><td>Trousers</td><td>To be updated</td></tr>
+        <tr><td>Hoodies</td><td>To be updated</td></tr>
+        <tr><td>Skirts</td><td>To be updated</td></tr>
+        <tr><td>Jackets</td><td>To be updated</td></tr>
+        <tr><td>Shorts</td><td>To be updated</td></tr>
+    </table>
+    </div>
+
+    <h2>Available Clothing Colours</h2>
+    <p>Sample colour options for our collection.</p>
+
+    <div class="table-container">
+    <table>
+        <tr>
+            <th>Clothing</th>
+            <th>Colours</th>
+        </tr>
+        <tr><td>T-Shirts</td><td>Black, White, Pink</td></tr>
+        <tr><td>Dresses</td><td>Black, Red, Cream</td></tr>
+        <tr><td>Jeans</td><td>Blue, Black, Grey</td></tr>
+        <tr><td>Tops</td><td>White, Pink, Brown</td></tr>
+        <tr><td>Trousers</td><td>Black, Beige, Brown</td></tr>
+        <tr><td>Hoodies</td><td>Grey, Black, White</td></tr>
+        <tr><td>Skirts</td><td>Black, White, Pink</td></tr>
+        <tr><td>Jackets</td><td>Black, Brown, Beige</td></tr>
+    </table>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <h2 class="section-title">
+        About Crystal Exclusive Boutique
+    </h2>
+
+    <p>
+    Welcome to Crystal Exclusive Boutique,
+    where fashion meets elegance.
+
+    We believe everyone deserves to look beautiful,
+    feel confident and express their personality
+    through fashion.
+
+    Our mission is to bring you stylish, beautiful
+    and carefully selected outfits for every occasion.
+
+    At Crystal Exclusive Boutique, your style
+    is our priority.
+    </p>
+
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+
+    <h2 class="section-title">
+        Visit Our Boutique
+    </h2>
+
+    <p>
+    Find us in Obuasi, Ashanti Region, Ghana.
+    </p>
+
+    <a
+    href="https://www.google.com/maps/search/?api=1&query=Obuasi%2C+Ghana"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="btn">
+        Find Us on Google Maps
+    </a>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2 class="section-title">
+        Get In Touch
+    </h2>
+
+    <p>
+    Have questions about our collection?
+    We would love to hear from you.
+    </p>
+
+    <p>
+    Email:
+    <a href="mailto:crystalboutique@example.com">
+    crystalboutique@example.com
+    </a>
+    </p>
+
+    <p>
+    Instagram: @crystalexclusiveboutique
+    </p>
+
+    <a href="https://wa.me/" class="btn">
+        Contact Us on WhatsApp
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>
+    © 2026 Crystal Exclusive Boutique.
+    All Rights Reserved.
+    </p>
+
+    <p>
+    Elegance. Confidence. Exclusivity.
+    </p>
+
+</footer>
+
+</body>
+</html>
+
+
+  
